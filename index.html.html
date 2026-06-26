@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Peluquería Style</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+        
+        body {
+            background: #f4f4f4;
+        }
+        
+        header {
+            background: #222;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        
+        nav {
+            background: #333;
+            padding: 10px;
+            text-align: center;
+        }
+        
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+        }
+        
+        .hero {
+            text-align: center;
+            padding: 50px;
+            background: white;
+        }
+        
+        .hero h1 {
+            margin-bottom: 15px;
+        }
+        
+        .btn {
+            background: #007bff;
+            color: white;
+            border: none;
+            padding: 12px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        
+        .container {
+            width: 80%;
+            margin: 30px auto;
+        }
+        
+        .servicios {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+        }
+        
+        .card {
+            background: white;
+            padding: 20px;
+            width: 250px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            text-align: center;
+        }
+        
+        form {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+        }
+        
+        input,
+        select {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+        }
+        
+        footer {
+            background: #222;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Peluquería Style</h1>
+    </header>
+
+    <nav>
+        <a href="#">Inicio</a>
+        <a href="#">Servicios</a>
+        <a href="#">Turnos</a>
+        <a href="#">Contacto</a>
+    </nav>
+
+    <section class="hero">
+        <h1>Reserva tu turno online</h1>
+        <p>Rápido, fácil y sin esperas.</p>
+        <br>
+        <button class="btn">Reservar Ahora</button>
+    </section>
+
+    <div class="container">
+
+        <h2 style="text-align:center; margin-bottom:20px;">
+            Nuestros Servicios
+        </h2>
+
+        <div class="servicios">
+            <div class="card">
+                <h3>Corte</h3>
+                <p>$8.000</p>
+            </div>
+
+            <div class="card">
+                <h3>Barba</h3>
+                <p>$5.000</p>
+            </div>
+
+            <div class="card">
+                <h3>Corte + Barba</h3>
+                <p>$12.000</p>
+            </div>
+        </div>
+
+        <br><br>
+
+        <h2>Solicitar Turno</h2>
+
+        <form>
+            <input type="text" placeholder="Nombre completo">
+
+            <input type="email" placeholder="Correo electrónico">
+
+            <select>
+            <option>Seleccionar servicio</option>
+            <option>Corte</option>
+            <option>Barba</option>
+            <option>Corte + Barba</option>
+        </select>
+
+            <input type="date">
+
+            <input type="time">
+
+            <button class="btn">Confirmar Turno</button>
+        </form>
+
+    </div>
+
+    <footer>
+        © 2026 Peluquería Style
+    </footer>
+
+</body>
+
+</html
